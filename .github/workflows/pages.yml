@@ -34,6 +34,7 @@ jobs:
           mkdir -p _site
           cp -r demo _site/
           cp -r src _site/
+          cp -r assets _site/
           cp demo/index.html _site/index.html
 
       - name: Upload artifact
