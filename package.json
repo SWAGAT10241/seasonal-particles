@@ -6,6 +6,13 @@
   "module": "src/index.js",
   "types": "src/types.d.ts",
   "type": "module",
+  "exports": {
+    ".": {
+      "types": "./src/types.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
   "author": "Swagat Sourav Dhar <swagatsourav10241@gmail.com>",
   "license": "MIT",
   "homepage": "https://swagat10241.github.io/seasonal-particles/",
